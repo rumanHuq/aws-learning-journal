@@ -14,5 +14,16 @@
         }
       }
     ]
+  },
+  "languages": {
+    "typescript": {
+      "format_on_save": true,
+      "formatter": {
+        "command": "/Users/ruman/Documents/codes/aws-journal/backend/node_modules/.bin/oxfmt",
+        "args": ["--stdin-filepath", "$FILE"],
+        "stdin": true,
+        "timeout_ms": 10000
+      }
+    }
   }
 }

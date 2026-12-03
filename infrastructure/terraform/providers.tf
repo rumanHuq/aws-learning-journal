@@ -37,3 +37,4 @@ provider "aws" {
     events         = local.endpoint
   }
 }
+

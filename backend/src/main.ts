@@ -2,7 +2,10 @@ import express from "express";
 
 const app = express();
 
-app.get("/", (_req, res) => {
+const BASE_URL = "/api/v1";
+const apiUrl = (route: string) => BASE_URL + route;
+
+app.get(apiUrl("/iam-role"), (_req, res) => {
   res.json({ hello: "world" });
 });
 
