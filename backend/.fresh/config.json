@@ -1,0 +1,18 @@
+{
+  "lsp": {
+    "typescript": [
+      {
+        "command": "/Users/ruman/Documents/codes/aws-journal/backend/node_modules/.bin/tsc",
+        "enabled": true,
+        "name": "tsc",
+        "args": ["--lsp", "--stdio"],
+        "auto_start": true,
+        "root_markers": ["tsconfig.json", "package.json", ".git"],
+        "language_id_overrides": {
+          "tsx": "typescriptreact",
+          "jsx": "javascriptreact"
+        }
+      }
+    ]
+  }
+}

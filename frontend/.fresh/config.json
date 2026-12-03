@@ -1,0 +1,41 @@
+{
+  "lsp": {
+    "typescript": [
+      {
+        "command": "/Users/ruman/Documents/codes/aws-journal/frontend/node_modules/.bin/tsc",
+        "enabled": true,
+        "name": "tsc",
+        "args": ["--lsp", "--stdio"],
+        "auto_start": true,
+        "root_markers": ["tsconfig.json", "package.json", ".git"],
+        "language_id_overrides": {
+          "tsx": "typescriptreact",
+          "jsx": "javascriptreact"
+        }
+      },
+      {
+        "command": "/Users/ruman/Documents/codes/aws-journal/frontend/node_modules/.bin/oxlint",
+        "enabled": true,
+        "name": "oxlint",
+        "args": ["--lsp"],
+        "auto_start": true,
+        "root_markers": [".oxlintrc.json", "oxlint.config.ts", "package.json", ".git"],
+        "only_features": ["diagnostics", "code_action"]
+      },
+      {
+        "command": "emmet-language-server",
+        "enabled": true,
+        "name": "emmet",
+        "args": ["--stdio"],
+        "auto_start": true,
+        "initialization_options": {
+          "includeLanguages": {
+            "javascript": "javascriptreact",
+            "typescript": "typescriptreact"
+          }
+        },
+        "only_features": ["completion"]
+      }
+    ]
+  }
+}
